@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<ScrollPane fitToHeight="true" fitToWidth="true" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.petadoptionapp.PetController">
+    <content>
+    <AnchorPane prefHeight="1400.0" prefWidth="900.0" style="-fx-padding: 0 0 50 0;-fx-background-color: #FFFEE9">
+
+
+        <Text layoutX="350" layoutY="70" text="Adopt a pet">
+        <font>
+            <Font name="Monaco" size="35" />
+        </font>
+    </Text>
+
+    <Label fx:id="Info" layoutX="340" layoutY="26">
+        <font>
+            <Font name="Monaco" size="18" />
+        </font>
+    </Label>
+
+    <ImageView fx:id="catImage" fitHeight="200" fitWidth="200" layoutX="90" layoutY="1050" pickOnBounds="true">
+        <image>
+            <Image url="@../../../Image/Cat.jpg" />
+        </image>
+    </ImageView>
+
+
+    <ImageView fx:id="dogImage" fitHeight="200" fitWidth="200" layoutX="90" layoutY="150">
+        <image>
+            <Image url="@../../../Image/Dog1.jpg" />
+        </image>
+    </ImageView>
+
+    <ImageView fx:id="dog2Image" fitHeight="200" fitWidth="200" layoutX="90" layoutY="730">
+        <image>
+            <Image url="@../../../Image/Dog2.jpg" />
+        </image>
+    </ImageView>
+
+    <ImageView fx:id="rabbitImage" fitHeight="200" fitWidth="200" layoutX="90" layoutY="450">
+        <image>
+            <Image url="@../../../Image/Rabbit.jpg" />
+        </image>
+    </ImageView>
+
+
+
+        <Text layoutX="150" layoutY="1300" text="Due to privacy. For more information please contact us or write an E-mail 📧">
+            <font>
+                <Font name="Monaco" size="14" />
+            </font>
+        </Text>
+
+        <Button layoutX="30" layoutY="1350" onAction="#backToFirstPage" text="Main Page">
+            <font>
+                <Font name="Monaco" size="14" />
+            </font>
+        </Button>
+
+        <Button layoutX="770" layoutY="1350" onAction="#lastPage" text="Confirm">
+            <font>
+                <Font name="Monaco" size="14" />
+            </font>
+        </Button>
+
+
+
+        <RadioButton fx:id="catButton" layoutX="30" layoutY="250" mnemonicParsing="false" />
+        <RadioButton fx:id="dogButton" layoutX="30" layoutY="530" mnemonicParsing="false" />
+        <RadioButton fx:id="rabbitButton" layoutX="30" layoutY="820" mnemonicParsing="false" />
+        <RadioButton fx:id="dog2Button" layoutX="30" layoutY="1120" mnemonicParsing="false" />
+
+
+
+    </AnchorPane>
+    </content>
+
+</ScrollPane>

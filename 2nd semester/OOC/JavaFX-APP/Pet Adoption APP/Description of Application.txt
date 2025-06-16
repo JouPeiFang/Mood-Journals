@@ -1,0 +1,20 @@
+- Idea and goal of App
+I want to create an App that users can adopt their own pets. I came out with this idea because nowadays more and more people want to have pets and I want to encourage people not to "buy" the pets. I want to help pets to find their new home and feel loved again. My goal for this App is to use what I learned from this and last semester to build a simple Application. Also help me prepare my exam.
+
+- Main functions and implemented features
+When users choose their own pets, it will automatically take the pet's name to the next page. Creating an Animal class and I can easily crate as many pets as I want without creating the same things again. 
+
+- Technical challenges and possible solutions
+The main challenges for this App is for users to download their own certificates. I used FileChooser fileChooser = new FileChooser(); to fulfill the requirements. I didn't know how to do it. However, I found a very useful website teaching me how to do it.
+https://stackoverflow.com/questions/62022692/how-to-create-new-file-with-fileechooser-in-javafx-and-save-data-in-file
+
+- What worked well?
+The information of the pets. Using comparable and collection.sorts, I don't need to spend time to adjust every information. Rotate every pet's info also helps me without making mistakes, especially when dealing with more than 10 pets in the future.
+
+- What would you improve?
+I want to rewrite the code that users can download the certificate just like the scenes instead of just the text that I created. However, I couldn't find the best solutions for now. 
+
+- First user reaction
+I showed few of my friends my application. They all like the idea of the Application and when users choose their own pets. It shows "Thank you for adopting <pet's name>"
+
+
